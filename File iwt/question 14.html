@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Question 14</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin:10px;
+      padding:20px;
+    }
+
+    .container {
+      display:flex;
+      flex-direction:row;
+      padding:20px;
+    }
+
+    .sidebar {
+      width:25%;
+      background-color: rgb(209, 128, 128);
+      padding:10px;
+    }
+
+    .main-content {
+      width:75%;
+      background-color: rgb(119, 184, 192);
+      padding:10px;
+    }
+    @media (max-width:768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .sidebar,.main-content {
+        width: 100%;
+      }
+    }
+
+    @media(min-width:1200px) {
+      .container {
+        max-width: 1200px;
+        margin: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="sidebar">
+      <h2>Sidebar</h2>
+      <p>Space for side content.</p>
+    </div>
+    <div class="main-content">
+      <h1>Main Content</h1>
+      <p>This is a space for content.</p>
+    </div>
+  </div>
+</body>
+</html>

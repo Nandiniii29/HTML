@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .parent{background-color:rgb(46, 94, 83);
+    margin-left:20px;
+    display:flex;
+    flex-wrap:wrap
+   }
+    .child{background-color:rgb(249, 255, 172);
+        margin:30px;
+        padding:70px;
+        flex-grow:1;
+        flex-shrink:1;
+        flex-basis:100px
+        
+    }
+    </style>
+<body>
+    <div class="parent">
+        <div class="child" style="flex-shrink:1">
+            This is first child.
+        </div>
+        <div class="child" style="flex-shrink:initial">
+            This is second child.
+        </div>
+        <div class="child" style="flex-shrink:inherit">
+            This is third child.
+        </div>
+        <div class="child" style="flex-shrink:8">
+            This is first child.
+        </div>
+        <div class="child" style="flex-grow:4">
+            This is second child.
+        </div> 
+        <div class="child" style="flex-shrink:10">
+            This is second child.
+        </div>
+        <div class="child" style="flex-shrink:6">
+            This is third child.
+         </div> 
+         <div class="child" style="flex-grow:1">
+            This is first child.
+        </div>
+         
+        <div class="child" style="flex-grow:8">
+            This is third child.
+        </div>
+        <div class="child" style="flex-grow:1">
+            This is first child.
+        </div>
+        <div class="child" style="flex-grow:4">
+            This is second child.
+        </div>
+        <div class="child" style="flex-grow:8">
+            This is third child.
+        </div>
+    </div>
+</body>
+</html> -
